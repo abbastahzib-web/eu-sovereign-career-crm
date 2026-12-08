@@ -1,4 +1,4 @@
-# EU sovereign career CRM
+<img src="assets/header.svg" alt="EU Sovereign Career CRM" width="100%">
 
 A small pipeline CRM for running a job search or a business development pipeline, built to keep its data in Europe. It runs on one EU hosted server, stores everything in a single file on that server, and does not depend on any US cloud service for storage, sign in or hosting.
 
