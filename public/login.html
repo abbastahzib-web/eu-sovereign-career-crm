@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pipeline">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f7efe4">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex,nofollow">
+<title>Career pipeline · Sign in</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon.png">
+<style>
+@font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(/fonts/instrument-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(/fonts/instrument-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:"Instrument Sans",-apple-system,sans-serif;color:#111;
+background:linear-gradient(160deg,#f7efe4 0%,#f6d9a8 55%,#e9874a 100%)}
+form{width:min(360px,90vw);background:#ffffffcc;backdrop-filter:blur(12px);border:1px solid #0000001a;border-radius:14px;padding:28px}
+h1{font-family:"Archivo","Arial Black",sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:22px;margin:0 0 20px;letter-spacing:.02em}
+label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+input{width:100%;font-size:16px;padding:11px 12px;border:1px solid #0000002a;border-radius:8px;background:#fff}
+button{margin-top:16px;width:100%;font-size:15px;font-weight:600;padding:12px;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer}
+p{min-height:20px;font-size:14px;color:#b3261e;margin:12px 0 0}
+</style>
+</head>
+<body>
+<form id="f">
+  <h1>Career pipeline</h1>
+  <label for="pw">Password</label>
+  <input id="pw" type="password" autocomplete="current-password" required autofocus>
+  <button>Sign in</button>
+  <p id="m"></p>
+</form>
+<script>
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();const m=document.getElementById('m');m.textContent='';
+  const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:document.getElementById('pw').value})});
+  if(r.ok){location.href='/'}else{const j=await r.json().catch(()=>({}));m.textContent=j.error||'Sign in failed'}
+});
+</script>
+</body>
+</html>

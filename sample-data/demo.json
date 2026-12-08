@@ -1,0 +1,205 @@
+{
+ "format": "career-crm-export",
+ "version": 1,
+ "exported": "2026-12-08T00:00:00Z",
+ "count": 15,
+ "docs": {
+  "meta/profile": {
+   "contact": {
+    "name": "Mara Lindqvist",
+    "location": "Eindhoven, Netherlands",
+    "email": "mara@example.com",
+    "phone": "+31 6 0000 0000",
+    "linkedin": "linkedin.com/in/example",
+    "linkedinUrl": "https://example.com/mara"
+   },
+   "rules": "Write in plain, direct English. Short sentences. No buzzwords.",
+   "facts": "Mara Lindqvist (fictional example person). 2019 to 2025: VP Sales, Fennick Analytics (fictional B2B data platform), grew revenue from EUR 2M to EUR 14M ARR, opened Germany and the Nordics, built a team of 18. 2015 to 2019: Head of Partnerships, Oaklane Software (fictional), signed 40 reseller partners across Europe. 2011 to 2015: Enterprise Account Executive, Brightwave Systems (fictional). Education: MSc Industrial Engineering. Languages: English, Dutch, Swedish, German."
+  },
+  "meta/sync": {
+   "at": "2026-12-08T06:40:00Z",
+   "research": {
+    "at": "2026-12-08T06:10:00Z"
+   }
+  },
+  "opps/brightfjord": {
+   "company": "Brightfjord Robotics (fictional)",
+   "role": "VP Commercial",
+   "stage": "interviewing",
+   "priority": "hot",
+   "type": "Full-time",
+   "location": "Munich, Germany",
+   "industry": "Robotics",
+   "summary": "Warehouse picking robots for mid sized logistics firms. Series A, 60 people.",
+   "requirements": "Has sold industrial or data products into logistics; built a first sales team.",
+   "fit": "Logistics revenue track record at Fennick; built a team from scratch.",
+   "risks": "No hardware sales experience.",
+   "contacts": [
+    {
+     "name": "Jonas Weber",
+     "title": "CEO",
+     "email": "jonas@example.com"
+    }
+   ],
+   "lastTouch": "2026-12-05",
+   "nextDate": "2026-12-10",
+   "nextStep": "Second interview with the CEO and the board member",
+   "source": "Sample data",
+   "url": "https://example.com/brightfjord"
+  },
+  "opps/brightfjord/activity/a1": {
+   "kind": "note",
+   "date": "2026-12-05",
+   "title": "Added to pipeline",
+   "body": "Sample activity for the demo.",
+   "source": "manual"
+  },
+  "opps/qubitwerk": {
+   "company": "Qubitwerk Labs (fictional)",
+   "role": "Head of Business Development",
+   "stage": "firstcall",
+   "priority": "warm",
+   "type": "Full-time",
+   "location": "Delft, Netherlands",
+   "industry": "Quantum computing",
+   "summary": "Quantum software toolkit for chemistry and materials research. Seed stage.",
+   "requirements": "Enterprise partnerships with R&D teams, comfort with deep tech.",
+   "fit": "Partnership background at Oaklane; Dutch based.",
+   "risks": "No direct quantum background, needs a fast learning story.",
+   "contacts": [
+    {
+     "name": "Eva Smit",
+     "title": "Co-founder",
+     "email": "eva@example.com"
+    }
+   ],
+   "lastTouch": "2026-12-02",
+   "nextDate": "2026-12-12",
+   "nextStep": "Send a one page view on their ideal customer profile",
+   "source": "Sample data",
+   "url": "https://example.com/qubitwerk"
+  },
+  "opps/qubitwerk/activity/a1": {
+   "kind": "note",
+   "date": "2026-12-02",
+   "title": "Added to pipeline",
+   "body": "Sample activity for the demo.",
+   "source": "manual"
+  },
+  "opps/verdantgrid": {
+   "company": "Verdant Grid Systems (fictional)",
+   "role": "Chief Commercial Officer",
+   "stage": "applied",
+   "priority": "warm",
+   "type": "Full-time",
+   "location": "Copenhagen, Denmark",
+   "industry": "Climate tech",
+   "summary": "Software that balances battery storage across the grid for utilities.",
+   "requirements": "Utility sales, long cycle enterprise deals, Nordic presence.",
+   "fit": "Nordic market opened at Fennick; speaks Swedish.",
+   "risks": "Has not sold to utilities.",
+   "contacts": [],
+   "lastTouch": "2026-11-28",
+   "nextDate": "2026-12-09",
+   "nextStep": "Follow up on application",
+   "source": "Sample data",
+   "url": "https://example.com/verdantgrid"
+  },
+  "opps/verdantgrid/activity/a1": {
+   "kind": "note",
+   "date": "2026-11-28",
+   "title": "Added to pipeline",
+   "body": "Sample activity for the demo.",
+   "source": "manual"
+  },
+  "opps/lumenledger": {
+   "company": "Lumen Ledger (fictional)",
+   "role": "VP Sales EMEA",
+   "stage": "qualified",
+   "priority": "cold",
+   "type": "Full-time",
+   "location": "Lisbon, Portugal",
+   "industry": "Blockchain",
+   "summary": "Tokenised settlement for trade finance banks.",
+   "requirements": "Bank sales, regulatory awareness.",
+   "fit": "Enterprise sales motion and EU expansion.",
+   "risks": "No banking network.",
+   "contacts": [],
+   "lastTouch": "2026-11-20",
+   "nextDate": "",
+   "nextStep": "Decide whether to apply",
+   "source": "Sample data",
+   "url": "https://example.com/lumenledger"
+  },
+  "opps/lumenledger/activity/a1": {
+   "kind": "note",
+   "date": "2026-11-20",
+   "title": "Added to pipeline",
+   "body": "Sample activity for the demo.",
+   "source": "manual"
+  },
+  "opps/aster-ai": {
+   "company": "Aster Signal AI (fictional)",
+   "role": "CRO",
+   "stage": "negotiating",
+   "priority": "hot",
+   "type": "Full-time",
+   "location": "Amsterdam, Netherlands",
+   "industry": "AI",
+   "summary": "Speech analytics for customer service teams. Series B.",
+   "requirements": "Scaled ARR from under EUR 5M to over EUR 15M.",
+   "fit": "Exactly the Fennick growth story.",
+   "risks": "Relocation not needed.",
+   "contacts": [
+    {
+     "name": "Pieter Bos",
+     "title": "CEO",
+     "email": "pieter@example.com"
+    },
+    {
+     "name": "Lisa Kramer",
+     "title": "Talent partner",
+     "email": "lisa@example.com"
+    }
+   ],
+   "lastTouch": "2026-12-07",
+   "nextDate": "2026-12-11",
+   "nextStep": "Review the offer terms",
+   "source": "Sample data",
+   "url": "https://example.com/aster-ai"
+  },
+  "opps/aster-ai/activity/a1": {
+   "kind": "note",
+   "date": "2026-12-07",
+   "title": "Added to pipeline",
+   "body": "Sample activity for the demo.",
+   "source": "manual"
+  },
+  "opps/aster-ai/activity/a2": {
+   "kind": "meeting",
+   "date": "2026-12-07",
+   "title": "Final interview with the CEO",
+   "body": "Discussed the first 90 days and the EMEA plan.",
+   "source": "manual"
+  },
+  "opps/brightfjord/news/n1": {
+   "title": "Brightfjord Robotics opens a second test site (fictional)",
+   "url": "https://example.com/news",
+   "date": "2026-11-30",
+   "summary": "Sample news item for the demo.",
+   "source": "example.com",
+   "by": "manual"
+  },
+  "notfit/old-co": {
+   "company": "Greyline Media (fictional)",
+   "role": "Sales Director",
+   "url": "",
+   "location": "London",
+   "industry": "Adtech",
+   "reason": "Outside the sectors I want",
+   "date": "2026-11-15",
+   "at": "2026-11-15T10:00:00Z"
+  }
+ },
+ "blobs": {}
+}
